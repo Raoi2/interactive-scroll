@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #000;
+  color: white;
+  overflow-x: hidden;
+}
+
+.scene {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* SCENE 1 */
+.scene-1 {
+  background: radial-gradient(circle at center, #1a1a1a, #000);
+  background-size: 120%;
+}
+
+.hero-text {
+  font-size: 6vw;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.hero-text span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(80px);
+  filter: blur(8px);
+}
+
+/* SCENE 2 */
+.scene-2 {
+  background: #111;
+}
+
+.section-text {
+  font-size: 4vw;
+  opacity: 0;
+  transform: translateY(100px);
+}
+
+/* SCENE 3 */
+.scene-3 {
+  background: #000;
+}
+
+.big-text {
+  font-size: 10vw;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1;
+  transform: scale(1.2);
+}
+
+/* SCENE 4 */
+.scene-4 {
+  background: #111;
+}
+
+.cta {
+  text-align: center;
+  opacity: 0;
+  transform: translateY(80px);
+}
+
+.cta h3 {
+  font-size: 3vw;
+  margin-bottom: 20px;
+}
+
+.cta button {
+  padding: 14px 36px;
+  font-size: 16px;
+  background: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero-text {
+    font-size: 10vw;
+  }
+
+  .section-text {
+    font-size: 8vw;
+    text-align: center;
+  }
+
+  .cta h3 {
+    font-size: 6vw;
+  }
+}
